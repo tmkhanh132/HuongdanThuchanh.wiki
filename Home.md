@@ -102,21 +102,36 @@ Dòng sự kiện chính
 4.Hủy hoàn tất hóa đơn
 
 
-##******** CRUD UC 07: Quản lý sản phâm <<crud>>********
+## CRUD UC 07: Quản lý sản phâm <<crud>>
+
 1.Quan lý chọn
+
 •	Tạo: bước 1a
+
 •	Truy xuất: bước 1b
+
 •	Cập nhật: bước 1c
+
 •	Xóa : bước 1d
+
 Bước 1a: Tạo
+
 •	1a.1 Tạo sản phẩm
+
 Bước 1b: Truy xuất
+
 •	1b.1 Quản lý truy xuất dữ liệu theo: tên, mã sản phẩm
+
 •	1b.2 Hệ thông hiện thị danh sách theo yêu cầu
+
 Bước 1c: Cập nhật
+
 •	1c.1 bao gồm bước 1b truy xuất
+
 •	1c.2 người dùng cung cấp giá trị mới để cập nhật
+
 Bước 1d: Xóa
+
 •	1d.1 người dùng xác đinh/ lựa chọn thông tin sản phẩm cần xóa
 
 ## CRUD UC 08: Quản lý Khách hàng <<crud>>
