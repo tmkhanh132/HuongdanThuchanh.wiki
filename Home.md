@@ -119,7 +119,7 @@ Bước 1c: Cập nhật
 Bước 1d: Xóa
 •	1d.1 người dùng xác đinh/ lựa chọn thông tin sản phẩm cần xóa
 
-##******** CRUD UC 08: Quản lý Khách hàng <<crud>>********
+## CRUD UC 08: Quản lý Khách hàng <<crud>>
 
 1.Quan lý chọn
 
