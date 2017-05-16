@@ -24,6 +24,8 @@ Thông tin tài khoản
  
 
 # 3.Sơ đồ use case và đặc tả hệ thống
+
+![Use Case Diagram](http://imgur.com/a/L4FDC)
  
 ## UC 01:	Đăng ký
 
