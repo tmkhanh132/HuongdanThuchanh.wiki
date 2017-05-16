@@ -58,7 +58,7 @@ Thông tin tài khoản
 
 * Tiền điều kiện:	Đã có tài khoản
 
-* Dòng sự kiện chính"
+* Dòng sự kiện chính:
 
 1.Nhập id .
 
@@ -89,7 +89,7 @@ Thông tin tài khoản
 
 2.Đặt hàng.
 
-3. Hệ thống đưa ra thông tin của đơn hàng trong đó có các thông tin ( tên sản phảm, mã sản phẩm,…).
+3.Hệ thống đưa ra thông tin của đơn hàng trong đó có các thông tin ( tên sản phảm, mã sản phẩm,…).
 
 4.Hoàn tất việc đặt hàng.
 
