@@ -4,6 +4,7 @@ Welcome to the HuongdanThuchanh wiki!
 Nhóm thực hiện xây dựng một trang web thương mại điện tử chuyên buôn bán các loại điện thoại di động. Nhóm sẽ sử dụng Drupal để thực hiện project này.
 
 Người dùng khi truy cập vào website có thể xem các mặt hàng, tìm kiếm mặt hàng theo tên. Mỗi người dùng sẽ có một tài khoản riêng (nếu chưa có thì có thể đăng ký). Các mặt hàng mà người dùng chọn đặt hàng sẽ được lưu lại theo mỗi account và chờ thanh toán. 
+
 Ngoài ra quản trị viên sẽ có tài khoản riêng để quản lý sản phẩm và tài khoản người dùng. Chức năng quản lý sẽ bao gồm: tìm kiếm, thêm, xóa, sửa.
 
 
