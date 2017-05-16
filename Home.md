@@ -3,29 +3,34 @@ Welcome to the HuongdanThuchanh wiki!
 # 2. Prototype thiết kế giao diện
 Cửa hàng
  
+![Cửa Hàng](http://i.imgur.com/89SiMrY.png)
+
 Chọn hàng
  
+![Chọn Hàng](http://i.imgur.com/tICIcrm.png)
+
 Đặt hàng
- 
 
-
-
-
-
-
+ ![Đặt Hàng](http://i.imgur.com/ppeGQRH.png)
 
 Thanh toán
+![Thanh Toán](http://i.imgur.com/wj1527B.png)
  
-Đăng ký
+
+Đăng ký![Đăng Ký](http://i.imgur.com/VKFWBT2.png)
  
 Đăng nhập
  
+![Đăng Nhập](http://i.imgur.com/iu4Ygfo.png)
+
 Thông tin tài khoản
- 
+
+ ![Thông Tin tài khoản](http://i.imgur.com/evVKrla.png)
+
 
 # 3.Sơ đồ use case và đặc tả hệ thống
  
-![](http://i.imgur.com/Ns8dFSh.png)
+![Use_Case_Diagram](http://i.imgur.com/Ns8dFSh.png)
 
 ## UC 01:	Đăng ký
 
