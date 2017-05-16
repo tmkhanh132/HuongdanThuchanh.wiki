@@ -1,31 +1,34 @@
 Welcome to the HuongdanThuchanh wiki!
 # 1. Giới thiệu về project.
 # 2. Prototype thiết kế giao diện
-Cửa hàng
+
+**Cửa hàng**
  
 ![Cửa Hàng](http://i.imgur.com/89SiMrY.png)
 
-Chọn hàng
+**Chọn hàng**
  
 ![Chọn Hàng](http://i.imgur.com/tICIcrm.png)
 
-Đặt hàng
+**Đặt hàng**
 
- ![Đặt Hàng](http://i.imgur.com/ppeGQRH.png)
+![Đặt Hàng](http://i.imgur.com/ppeGQRH.png)
 
-Thanh toán
+**Thanh toán**
+
 ![Thanh Toán](http://i.imgur.com/wj1527B.png)
  
+**Đăng ký**
 
-Đăng ký![Đăng Ký](http://i.imgur.com/VKFWBT2.png)
+![Đăng Ký](http://i.imgur.com/VKFWBT2.png)
  
-Đăng nhập
+**Đăng nhập**
  
 ![Đăng Nhập](http://i.imgur.com/iu4Ygfo.png)
 
-Thông tin tài khoản
+**Thông tin tài khoản**
 
- ![Thông Tin tài khoản](http://i.imgur.com/evVKrla.png)
+![Thông Tin tài khoản](http://i.imgur.com/evVKrla.png)
 
 
 # 3.Sơ đồ use case và đặc tả hệ thống
