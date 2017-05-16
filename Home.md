@@ -122,22 +122,32 @@ Bước 1d: Xóa
 ##******** CRUD UC 08: Quản lý Khách hàng <<crud>>********
 
 1.Quan lý chọn
+
 •	Tạo: bước 1a
+
 •	Truy xuất: bước 1b
+
 •	Cập nhật: bước 1c
+
 •	Xóa : bước 1d
 
 Bước 1a: Tạo
+
 •	1a.1 Tạo tài khoản mới
 
 Bước 1b: Truy xuất
+
 •	1b.1 Quản lý truy xuất dữ liệu theo: tên, mã khách hàng
+
 •	1b.2 Hệ thông hiện thị danh sách theo yêu cầu
 
 Bước 1c: Cập nhật
+
 •	1c.1 bao gồm bước 1b truy xuất
+
 •	1c.2 người dùng cung cấp giá trị mới để cập nhật
 
 Bước 1d: Xóa
+
 •	1d.1 người dùng xác đinh/ lựa chọn thông tin khách hàng cần xóa
 
