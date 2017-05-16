@@ -90,15 +90,24 @@ Dòng sự kiện chính
 
 
 
-##******** UC 06	Hủy đơn hàng********
-Mô tả	Nhân viên bán hàng hủy đơn hàng nếu không phù hợp
-Tác nhân	Nhân viên bán hàng
-Use case liên quan	Hủy đơn hàng
-Tiền điều kiện	Có đơn hàng trong hệ thống
-Dòng sự kiện chính
+## UC 06	Hủy đơn hàng
+
+* Mô tả:	Nhân viên bán hàng hủy đơn hàng nếu không phù hợp
+
+* Tác nhân:	Nhân viên bán hàng
+
+* Use case liên quan:	Hủy đơn hàng
+
+* Tiền điều kiện:	Có đơn hàng trong hệ thống
+
+* Dòng sự kiện chính:
+
 1.Nhập mã đơn hàng hàng cần hủy
+
 2.Hệ thống hiển thị đơn hàng ( mã đơn hàng, tên khách hàng, địa chỉ…)
+
 3.Bấm nút ‘Hủy’
+
 4.Hủy hoàn tất hóa đơn
 
 
