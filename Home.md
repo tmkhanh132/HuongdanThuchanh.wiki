@@ -25,67 +25,106 @@ Thông tin tài khoản
 
 # 3.Sơ đồ use case và đặc tả hệ thống
  
-## UC 01	Đăng ký
-Mô tả:	Đăng ký tài khoản 
+## UC 01:	Đăng ký
 
-Tác nhân:	Khách hàng
+* Mô tả:	Đăng ký tài khoản 
 
-Use case liên quan:	Đăng Nhập
+* Tác nhân:	Khách hàng
 
-Tiền điều kiện:	Không có
+* Use case liên quan:	Đăng Nhập
 
-Dòng sự kiện chính:
+* Tiền điều kiện:	Không có
+
+* Dòng sự kiện chính:
 
 1. Nhập id 
+
 2. Nhập mật khẩu
+
 3. Nhập lại mật khẩu
+
 4. Nhập email
+
 5. Bấm nút  ‘Đăng ký’
 
 
-## ********UC 02	Đăng nhập********
-Mô tả	Đăng nhập tài khoản vào hệ thống 
-Tác nhân	Khách hàng
-Use case liên quan	Đặt Hàng, Đăng Ký.
-Tiền điều kiện	Đã có tài khoản
-Dòng sự kiện chính
-1.Nhập id 
-2.Nhập mật khẩu
-3.Bấm nút ‘Đăng nhập’
-4.Kiểm tra tài khoản
-5.[Hợp lệ]Đăng nhập vào hệ thống
-6.Kiểm tra tình trạng thân thiết
+## UC 02	Đăng nhập
+
+* Mô tả:	Đăng nhập tài khoản vào hệ thống .
+
+* Tác nhân:	Khách hàng.
+
+* Use case liên quan:	Đặt Hàng, Đăng Ký.
+
+* Tiền điều kiện:	Đã có tài khoản
+
+* Dòng sự kiện chính"
+
+1.Nhập id .
+
+2.Nhập mật khẩu.
+
+3.Bấm nút ‘Đăng nhập’.
+
+4.Kiểm tra tài khoản.
+
+5.[Hợp lệ]Đăng nhập vào hệ thống.
+
+6.Kiểm tra tình trạng thân thiết.
 
 
-## ********UC 03	Đặt hang********
-Mô tả	Cho khách hàng đặt hàng sản phẩm cần mua
-Tác nhân	Khách hàng
-Use case liên quan	Đặt hàng, thanh toán, đăng nhập.
-Tiền điều kiện	Đã có tài khoản và đăng nhập
-Dòng sự kiện chính
-1.Chọn một sản phẩm
-2.Đặt hàng
-3. Hệ thống đưa ra thông tin của đơn hàng trong đó có các thông tin ( tên sản phảm, mã sản phẩm,…)
-4.Hoàn tất việc đặt hàng
+## UC 03	Đặt hàng
+
+* Mô tả:	Cho khách hàng đặt hàng sản phẩm cần mua.
+
+* Tác nhân:	Khách hàng.
+
+* Use case liên quan:	Đặt hàng, thanh toán, đăng nhập.
+
+* Tiền điều kiện:	Đã có tài khoản và đăng nhập.
+
+* Dòng sự kiện chính:
+
+1.Chọn một sản phẩm.
+
+2.Đặt hàng.
+
+3. Hệ thống đưa ra thông tin của đơn hàng trong đó có các thông tin ( tên sản phảm, mã sản phẩm,…).
+
+4.Hoàn tất việc đặt hàng.
 
 
 
-## ********UC 04	Thanh Toán********
-Mô tả	Khách hàng điền thông tin cá nhân (số điện thoại, địa chỉ, họ tên) để giao hàng.
-Tác nhân	Khách hàng
-Use case liên quan	Đặt hàng, thanh toán, đăng nhập.
-Tiền điều kiện	Đã chọn sản phẩm và nhấn “Đặt hàng” ở Use Case Đặt Hàng.
-Dòng sự kiện chính
+## UC 04:	Thanh Toán
+
+* Mô tả:	Khách hàng điền thông tin cá nhân (số điện thoại, địa chỉ, họ tên) để giao hàng.
+
+* Tác nhân:	Khách hàng
+
+* Use case liên quan:	Đặt hàng, thanh toán, đăng nhập.
+
+* Tiền điều kiện:	Đã chọn sản phẩm và nhấn “Đặt hàng” ở Use Case Đặt Hàng.
+
+* Dòng sự kiện chính:
+
 1.	Điền thông tin cả nhân.
+
 2.	Khách hàng nhấn Thanh Toán.
 
-##******** UC 05	Tìm kiếm********
-Mô tả	Cho khách hàng tìm kiếm sản phẩm cần mua
-Tác nhân	Khách hàng
-Use case liên quan	Không có
-Tiền điều kiện	Không có
-Dòng sự kiện chính
+## UC 05	Tìm kiếm
+
+* Mô tả:	Cho khách hàng tìm kiếm sản phẩm cần mua.
+
+* Tác nhân:	Khách hàng.
+
+* Use case liên quan:	Không có.
+
+* Tiền điều kiện:	Không có.
+
+* Dòng sự kiện chính:
+
 1. Khách hàng điền tên sản phẩm.
+
 2. Khách hàng bấm nút Tìm kiếm.
 
 
