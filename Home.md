@@ -232,3 +232,19 @@ Bước 1d: Xóa
 
 •	1d.1 người dùng xác đinh/ lựa chọn thông tin khách hàng cần xóa
 
+# 4. Các chức năng của trang web.
+Về kỹ thuật nhóm sẽ sử dụng CMS Drupal version 7 để thực hiện.
+-Khách hàng
+* Đăng ký
+* Đăng nhập
+* Tìm kiếm sản phẩm theo nhiều hình thức(giá tiền, loại sản phẩm, sản phẩm mới, sản phẩm nổi bậc)
+* Thanh toán trực tiếp qua Paypal
+* Đa ngôn ngữ( tiến Anh, tiếng Việt)
+* Hỗ trợ live chat trực tuyến
+* Coupon
+* Quản lý đơn hàng
+-Admin
+* Quản lý Khách hàng
+* Quản lý sản phẩm
+* Chỉnh sửa nội dung, quảng cáo
+* Quản lý đổi trả hàng, khiếu nại
