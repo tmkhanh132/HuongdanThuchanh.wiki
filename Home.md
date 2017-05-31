@@ -235,7 +235,8 @@ Bước 1d: Xóa
 # 4. Các chức năng của trang web.
 Về kỹ thuật nhóm sẽ sử dụng CMS Drupal version 7 để thực hiện.
 
-*-Khách hàng
+### Khách hàng
+
 * Đăng ký
 * Đăng nhập
 * Tìm kiếm sản phẩm theo nhiều hình thức(giá tiền, loại sản phẩm, sản phẩm mới, sản phẩm nổi bậc)
@@ -244,7 +245,8 @@ Về kỹ thuật nhóm sẽ sử dụng CMS Drupal version 7 để thực hiệ
 * Hỗ trợ live chat trực tuyến
 * Coupon
 * Quản lý đơn hàng
--*Admin
+
+### Admin
 
 * Quản lý Khách hàng
 * Quản lý sản phẩm
